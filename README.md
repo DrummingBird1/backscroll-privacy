@@ -1,0 +1,8 @@
+# Backscroll privacy policy
+
+The privacy policy of **Backscroll**, a browser extension that exports your own WhatsApp Web chats to files on your computer.
+
+- Read it: https://drummingbird1.github.io/backscroll-privacy/
+- Questions: [open an issue](https://github.com/DrummingBird1/backscroll-privacy/issues)
+
+The policy itself is [`index.md`](index.md), published with GitHub Pages.
