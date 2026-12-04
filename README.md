@@ -4,5 +4,6 @@ The privacy policy of **Backscroll**, a browser extension that exports your own 
 
 - Read it: https://drummingbird1.github.io/backscroll-privacy/
 - Questions: [open an issue](https://github.com/DrummingBird1/backscroll-privacy/issues)
+- Reporting a security issue: please use [private vulnerability reporting](https://github.com/DrummingBird1/backscroll-privacy/security/advisories/new), not a public issue
 
 The policy itself is [`index.md`](index.md), published with GitHub Pages.
