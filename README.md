@@ -7,3 +7,5 @@ The privacy policy of **Backscroll**, a browser extension that exports your own 
 - Reporting a security issue: please use [private vulnerability reporting](https://github.com/DrummingBird1/backscroll-privacy/security/advisories/new), not a public issue
 
 The policy itself is [`index.md`](index.md), published with GitHub Pages.
+
+Made by Solvaris · [More games, extensions and tools](https://solvaris-website.vercel.app)
