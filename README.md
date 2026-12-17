@@ -8,4 +8,4 @@ The privacy policy of **Backscroll**, a browser extension that exports your own 
 
 The policy itself is [`index.md`](index.md), published with GitHub Pages.
 
-Made by Solvaris · [More games, extensions and tools](https://solvaris-website.vercel.app)
+Made by Solvaris · [More games, extensions and tools](https://solvaris-website.pages.dev)

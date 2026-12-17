@@ -43,4 +43,4 @@ Only export chats you are entitled to export, and respect the privacy of the oth
 
 If this policy changes, the new version is published at https://drummingbird1.github.io/backscroll-privacy/ with a new date. Questions: open an issue at https://github.com/DrummingBird1/backscroll-privacy/issues.
 
-Made by Solvaris · [More games, extensions and tools](https://solvaris-website.vercel.app)
+Made by Solvaris · [More games, extensions and tools](https://solvaris-website.pages.dev)
